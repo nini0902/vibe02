@@ -95,15 +95,6 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
-## Constitution Alignment *(mandatory)*
-
-- **CA-001 (TDD)**: Define how this feature enforces Red -> Green -> Refactor, including which tests must fail first.
-- **CA-002 (Git Checkpoints)**: Define where `git status` will be checked at minimum (start, after major changes, before completion).
-- **CA-003 (Spec Protection)**: Confirm implementation MUST NOT delete or overwrite `spec.md`, `plan.md`, `tasks.md`, or related design artifacts.
-- **CA-004 (Task Tracking)**: Confirm `tasks.md` checkboxes MUST be updated immediately as tasks are completed.
-- **CA-005 (Web Default)**: If this is a website feature and user did not specify otherwise, default scope MUST target a deployable GitHub Pages static frontend.
-- **CA-006 (Docs Discipline)**: Confirm no new Markdown files are added solely for change logs or work summaries unless explicitly requested by user.
-
 ### Key Entities *(include if feature involves data)*
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]

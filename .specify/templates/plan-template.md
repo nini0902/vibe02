@@ -22,7 +22,7 @@
 **Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
 **Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
 **Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [e.g., library/cli/static-web/web-service/mobile-app/compiler/desktop-app or NEEDS CLARIFICATION]  
+**Project Type**: [e.g., library/cli/web-service/mobile-app/compiler/desktop-app or NEEDS CLARIFICATION]  
 **Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
 **Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
@@ -31,12 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- [ ] 已定義 TDD 策略（Red -> Green -> Refactor）與對應測試範圍。
-- [ ] 已定義 Git 檢查點（至少：開始前、重大變更後、結束前）與執行方式。
-- [ ] 已定義 `tasks.md` 維護規則（完成即勾選 `[X]`，不可延後批次補記）。
-- [ ] 已定義規格檔保護策略（`spec.md`、`plan.md`、`tasks.md` 不得被刪除或覆蓋）。
-- [ ] 若為網站專案且需求未另行指定，架構預設為可部署 GitHub Pages 的前端靜態網站。
-- [ ] 已確認不新增僅用於變更紀錄/工作總結的新 Markdown 文件（除非使用者明確要求）。
+[Gates determined based on constitution file]
 
 ## Project Structure
 
